@@ -1,0 +1,169 @@
+{
+  "clips": [
+    {
+      "confirmed_tags": [
+        "entry"
+      ],
+      "id": "T01",
+      "ratings": {
+        "clarity": 5,
+        "framing": 4,
+        "stability": 4
+      },
+      "source_order": 1,
+      "title": "Cast arrives"
+    },
+    {
+      "confirmed_tags": [
+        "repair"
+      ],
+      "id": "T02",
+      "ratings": {
+        "clarity": 3,
+        "framing": 3,
+        "stability": 4
+      },
+      "source_order": 2,
+      "title": "Cue check"
+    },
+    {
+      "confirmed_tags": [
+        "welcome"
+      ],
+      "id": "T03",
+      "ratings": {
+        "clarity": 5,
+        "framing": 3,
+        "stability": 5
+      },
+      "source_order": 3,
+      "title": "Director welcome"
+    },
+    {
+      "confirmed_tags": [
+        "dance"
+      ],
+      "id": "T04",
+      "ratings": {
+        "clarity": 4,
+        "framing": 5,
+        "stability": 4
+      },
+      "source_order": 4,
+      "title": "Stage left"
+    },
+    {
+      "confirmed_tags": [
+        "dance"
+      ],
+      "id": "T05",
+      "ratings": {
+        "clarity": 5,
+        "framing": 5,
+        "stability": 5
+      },
+      "source_order": 5,
+      "title": "Ensemble"
+    },
+    {
+      "confirmed_tags": [
+        "reaction"
+      ],
+      "id": "T06",
+      "ratings": {
+        "clarity": 5,
+        "framing": 5,
+        "stability": 4
+      },
+      "source_order": 6,
+      "title": "Director reaction"
+    },
+    {
+      "confirmed_tags": [
+        "reaction"
+      ],
+      "id": "T07",
+      "ratings": {
+        "clarity": 3,
+        "framing": 4,
+        "stability": 4
+      },
+      "source_order": 7,
+      "title": "Cast reaction"
+    },
+    {
+      "confirmed_tags": [
+        "dance"
+      ],
+      "id": "T08",
+      "ratings": {
+        "clarity": 5,
+        "framing": 4,
+        "stability": 5
+      },
+      "source_order": 8,
+      "title": "Solo detail"
+    },
+    {
+      "confirmed_tags": [
+        "curtain"
+      ],
+      "id": "T09",
+      "ratings": {
+        "clarity": 3,
+        "framing": 2,
+        "stability": 3
+      },
+      "source_order": 9,
+      "title": "Dress run ending"
+    },
+    {
+      "confirmed_tags": [
+        "welcome"
+      ],
+      "id": "T10",
+      "ratings": {
+        "clarity": 4,
+        "framing": 4,
+        "stability": 3
+      },
+      "source_order": 10,
+      "title": "Notes and thanks"
+    },
+    {
+      "confirmed_tags": [
+        "packdown"
+      ],
+      "id": "T11",
+      "ratings": {
+        "clarity": 4,
+        "framing": 3,
+        "stability": 4
+      },
+      "source_order": 11,
+      "title": "Fold backdrop"
+    },
+    {
+      "confirmed_tags": [
+        "packdown"
+      ],
+      "id": "T12",
+      "ratings": {
+        "clarity": 3,
+        "framing": 2,
+        "stability": 2
+      },
+      "source_order": 12,
+      "title": "Clear props"
+    }
+  ],
+  "fps": 30,
+  "key": "theatre",
+  "priorities": [
+    "welcome",
+    "dance",
+    "reaction",
+    "curtain"
+  ],
+  "target_frames": 600
+}

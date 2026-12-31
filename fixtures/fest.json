@@ -1,0 +1,169 @@
+{
+  "clips": [
+    {
+      "confirmed_tags": [
+        "repair"
+      ],
+      "id": "C01",
+      "ratings": {
+        "clarity": 3,
+        "framing": 2,
+        "stability": 3
+      },
+      "source_order": 1,
+      "title": "Projector repair"
+    },
+    {
+      "confirmed_tags": [
+        "entry"
+      ],
+      "id": "C02",
+      "ratings": {
+        "clarity": 3,
+        "framing": 3,
+        "stability": 4
+      },
+      "source_order": 2,
+      "title": "Entry queue"
+    },
+    {
+      "confirmed_tags": [
+        "entry"
+      ],
+      "id": "C03",
+      "ratings": {
+        "clarity": 5,
+        "framing": 4,
+        "stability": 4
+      },
+      "source_order": 3,
+      "title": "Doors open"
+    },
+    {
+      "confirmed_tags": [
+        "welcome"
+      ],
+      "id": "C04",
+      "ratings": {
+        "clarity": 4,
+        "framing": 4,
+        "stability": 3
+      },
+      "source_order": 4,
+      "title": "Welcome"
+    },
+    {
+      "confirmed_tags": [
+        "dance"
+      ],
+      "id": "C05",
+      "ratings": {
+        "clarity": 5,
+        "framing": 5,
+        "stability": 5
+      },
+      "source_order": 5,
+      "title": "Dance wide"
+    },
+    {
+      "confirmed_tags": [
+        "dance"
+      ],
+      "id": "C06",
+      "ratings": {
+        "clarity": 5,
+        "framing": 4,
+        "stability": 5
+      },
+      "source_order": 6,
+      "title": "Dance close"
+    },
+    {
+      "confirmed_tags": [
+        "dance"
+      ],
+      "id": "C07",
+      "ratings": {
+        "clarity": 4,
+        "framing": 5,
+        "stability": 4
+      },
+      "source_order": 7,
+      "title": "Dance side"
+    },
+    {
+      "confirmed_tags": [
+        "reaction"
+      ],
+      "id": "C08",
+      "ratings": {
+        "clarity": 5,
+        "framing": 5,
+        "stability": 4
+      },
+      "source_order": 8,
+      "title": "Applause"
+    },
+    {
+      "confirmed_tags": [
+        "reaction"
+      ],
+      "id": "C09",
+      "ratings": {
+        "clarity": 3,
+        "framing": 4,
+        "stability": 4
+      },
+      "source_order": 9,
+      "title": "Cheering"
+    },
+    {
+      "confirmed_tags": [
+        "award"
+      ],
+      "id": "C10",
+      "ratings": {
+        "clarity": 5,
+        "framing": 3,
+        "stability": 5
+      },
+      "source_order": 10,
+      "title": "Trophy"
+    },
+    {
+      "confirmed_tags": [
+        "curtain"
+      ],
+      "id": "C11",
+      "ratings": {
+        "clarity": 4,
+        "framing": 3,
+        "stability": 4
+      },
+      "source_order": 11,
+      "title": "Curtain call"
+    },
+    {
+      "confirmed_tags": [
+        "packdown"
+      ],
+      "id": "C12",
+      "ratings": {
+        "clarity": 3,
+        "framing": 2,
+        "stability": 2
+      },
+      "source_order": 12,
+      "title": "Packing up"
+    }
+  ],
+  "fps": 30,
+  "key": "fest",
+  "priorities": [
+    "repair",
+    "dance",
+    "reaction",
+    "award"
+  ],
+  "target_frames": 600
+}

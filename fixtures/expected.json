@@ -1,0 +1,304 @@
+{
+  "fest": {
+    "draft": [
+      "C03",
+      "C05",
+      "C06",
+      "C08",
+      "C10"
+    ],
+    "incoming": "C01",
+    "mean_q": 94.4,
+    "missing": [
+      "repair"
+    ],
+    "options": [
+      {
+        "clip_ids": [
+          "C01",
+          "C03",
+          "C05",
+          "C08",
+          "C10"
+        ],
+        "gained": [
+          "repair"
+        ],
+        "incoming": "C01",
+        "lost": [],
+        "mean_q": 86.4,
+        "outgoing": "C06",
+        "priority_count": 4,
+        "rank": [
+          0,
+          0,
+          -432,
+          "C06"
+        ]
+      },
+      {
+        "clip_ids": [
+          "C01",
+          "C03",
+          "C06",
+          "C08",
+          "C10"
+        ],
+        "gained": [
+          "repair"
+        ],
+        "incoming": "C01",
+        "lost": [],
+        "mean_q": 85.6,
+        "outgoing": "C05",
+        "priority_count": 4,
+        "rank": [
+          0,
+          0,
+          -428,
+          "C05"
+        ]
+      },
+      {
+        "clip_ids": [
+          "C01",
+          "C05",
+          "C06",
+          "C08",
+          "C10"
+        ],
+        "gained": [
+          "repair"
+        ],
+        "incoming": "C01",
+        "lost": [
+          "entry"
+        ],
+        "mean_q": 87.6,
+        "outgoing": "C03",
+        "priority_count": 4,
+        "rank": [
+          0,
+          1,
+          -438,
+          "C03"
+        ]
+      },
+      {
+        "clip_ids": [
+          "C01",
+          "C03",
+          "C05",
+          "C06",
+          "C08"
+        ],
+        "gained": [
+          "repair"
+        ],
+        "incoming": "C01",
+        "lost": [
+          "award"
+        ],
+        "mean_q": 87.2,
+        "outgoing": "C10",
+        "priority_count": 3,
+        "rank": [
+          1,
+          1,
+          -436,
+          "C10"
+        ]
+      },
+      {
+        "clip_ids": [
+          "C01",
+          "C03",
+          "C05",
+          "C06",
+          "C10"
+        ],
+        "gained": [
+          "repair"
+        ],
+        "incoming": "C01",
+        "lost": [
+          "reaction"
+        ],
+        "mean_q": 86.8,
+        "outgoing": "C08",
+        "priority_count": 3,
+        "rank": [
+          1,
+          1,
+          -434,
+          "C08"
+        ]
+      }
+    ],
+    "quality": {
+      "C01": 56,
+      "C02": 66,
+      "C03": 90,
+      "C04": 74,
+      "C05": 100,
+      "C06": 96,
+      "C07": 84,
+      "C08": 94,
+      "C09": 70,
+      "C10": 92,
+      "C11": 76,
+      "C12": 50
+    }
+  },
+  "theatre": {
+    "draft": [
+      "T01",
+      "T03",
+      "T05",
+      "T06",
+      "T08"
+    ],
+    "incoming": "T09",
+    "mean_q": 94.4,
+    "missing": [
+      "curtain"
+    ],
+    "options": [
+      {
+        "clip_ids": [
+          "T01",
+          "T03",
+          "T05",
+          "T06",
+          "T09"
+        ],
+        "gained": [
+          "curtain"
+        ],
+        "incoming": "T09",
+        "lost": [],
+        "mean_q": 86.4,
+        "outgoing": "T08",
+        "priority_count": 4,
+        "rank": [
+          0,
+          0,
+          -432,
+          "T08"
+        ]
+      },
+      {
+        "clip_ids": [
+          "T01",
+          "T03",
+          "T06",
+          "T08",
+          "T09"
+        ],
+        "gained": [
+          "curtain"
+        ],
+        "incoming": "T09",
+        "lost": [],
+        "mean_q": 85.6,
+        "outgoing": "T05",
+        "priority_count": 4,
+        "rank": [
+          0,
+          0,
+          -428,
+          "T05"
+        ]
+      },
+      {
+        "clip_ids": [
+          "T03",
+          "T05",
+          "T06",
+          "T08",
+          "T09"
+        ],
+        "gained": [
+          "curtain"
+        ],
+        "incoming": "T09",
+        "lost": [
+          "entry"
+        ],
+        "mean_q": 87.6,
+        "outgoing": "T01",
+        "priority_count": 4,
+        "rank": [
+          0,
+          1,
+          -438,
+          "T01"
+        ]
+      },
+      {
+        "clip_ids": [
+          "T01",
+          "T05",
+          "T06",
+          "T08",
+          "T09"
+        ],
+        "gained": [
+          "curtain"
+        ],
+        "incoming": "T09",
+        "lost": [
+          "welcome"
+        ],
+        "mean_q": 87.2,
+        "outgoing": "T03",
+        "priority_count": 3,
+        "rank": [
+          1,
+          1,
+          -436,
+          "T03"
+        ]
+      },
+      {
+        "clip_ids": [
+          "T01",
+          "T03",
+          "T05",
+          "T08",
+          "T09"
+        ],
+        "gained": [
+          "curtain"
+        ],
+        "incoming": "T09",
+        "lost": [
+          "reaction"
+        ],
+        "mean_q": 86.8,
+        "outgoing": "T06",
+        "priority_count": 3,
+        "rank": [
+          1,
+          1,
+          -434,
+          "T06"
+        ]
+      }
+    ],
+    "quality": {
+      "T01": 90,
+      "T02": 66,
+      "T03": 92,
+      "T04": 84,
+      "T05": 100,
+      "T06": 94,
+      "T07": 70,
+      "T08": 96,
+      "T09": 56,
+      "T10": 74,
+      "T11": 76,
+      "T12": 50
+    }
+  }
+}
