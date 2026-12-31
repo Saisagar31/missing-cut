@@ -1,0 +1,13 @@
+{
+  "request": {
+    "body": null,
+    "method": "GET",
+    "path": "/api/health"
+  },
+  "response": {
+    "body": {
+      "ok": true
+    },
+    "status": 200
+  }
+}

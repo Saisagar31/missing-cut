@@ -1,0 +1,52 @@
+{
+  "request": {
+    "body": {
+      "fps": 30,
+      "name": "My event",
+      "priorities": [
+        "repair",
+        "dance"
+      ],
+      "request_id": "create-01",
+      "target_frames": 600
+    },
+    "method": "POST",
+    "path": "/api/projects"
+  },
+  "response": {
+    "body": {
+      "approved_revision_id": null,
+      "clips": [],
+      "coverage": {
+        "candidates": {
+          "dance": [],
+          "repair": []
+        },
+        "covered": [],
+        "mean_q": null,
+        "missing": [
+          "dance",
+          "repair"
+        ],
+        "other_angle_ids": [],
+        "other_missing": [],
+        "priority_count": 0,
+        "priority_total": 2,
+        "unresolved_ids": []
+      },
+      "fps": 30,
+      "head_id": null,
+      "id": "p2",
+      "name": "My event",
+      "priorities": [
+        "repair",
+        "dance"
+      ],
+      "revisions": [],
+      "state_version": 1,
+      "target_frames": 600,
+      "undo_target_id": null
+    },
+    "status": 201
+  }
+}

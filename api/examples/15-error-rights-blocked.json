@@ -1,0 +1,24 @@
+{
+  "request": {
+    "body": {
+      "base_version": 8,
+      "request_id": "regrant-01",
+      "rights": {
+        "external": false,
+        "local": true,
+        "public": false
+      }
+    },
+    "method": "PATCH",
+    "path": "/api/projects/p1/clips/C05"
+  },
+  "response": {
+    "body": {
+      "error": {
+        "code": "rights_blocked",
+        "message": "This shot was withdrawn. Import it again with fresh permission to use it."
+      }
+    },
+    "status": 403
+  }
+}

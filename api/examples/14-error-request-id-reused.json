@@ -1,0 +1,22 @@
+{
+  "request": {
+    "body": {
+      "base_version": 8,
+      "locked_ids": [
+        "C08"
+      ],
+      "request_id": "draft-01"
+    },
+    "method": "POST",
+    "path": "/api/projects/p1/draft"
+  },
+  "response": {
+    "body": {
+      "error": {
+        "code": "request_id_reused",
+        "message": "This request ID was already used for a different change. Use a new one."
+      }
+    },
+    "status": 409
+  }
+}

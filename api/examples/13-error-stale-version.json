@@ -1,0 +1,21 @@
+{
+  "request": {
+    "body": {
+      "base_version": 2,
+      "locked_ids": [],
+      "request_id": "draft-02"
+    },
+    "method": "POST",
+    "path": "/api/projects/p1/draft"
+  },
+  "response": {
+    "body": {
+      "error": {
+        "code": "stale_version",
+        "current_version": 8,
+        "message": "This cut changed. Refresh to compare again."
+      }
+    },
+    "status": 409
+  }
+}

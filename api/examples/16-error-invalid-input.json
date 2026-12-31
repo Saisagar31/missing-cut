@@ -1,0 +1,20 @@
+{
+  "request": {
+    "body": {
+      "base_version": 8,
+      "name": "",
+      "request_id": "name-01"
+    },
+    "method": "PATCH",
+    "path": "/api/projects/p1"
+  },
+  "response": {
+    "body": {
+      "error": {
+        "code": "invalid_input",
+        "message": "name: String should have at least 1 character"
+      }
+    },
+    "status": 422
+  }
+}

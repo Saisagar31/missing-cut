@@ -1,0 +1,16 @@
+{
+  "request": {
+    "body": null,
+    "method": "GET",
+    "path": "/api/projects/p1/jobs/unknown"
+  },
+  "response": {
+    "body": {
+      "error": {
+        "code": "not_found",
+        "message": "This job was not found in the project."
+      }
+    },
+    "status": 404
+  }
+}
